@@ -19,3 +19,18 @@ output {
   display: block;
   margin: 1rem 0;
 }
+
+button {
+  background: #17352b;
+  color: #fff;
+  padding: .65rem 1rem;
+  border: 0;
+  border-radius: .4rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid #17352b;
+  outline-offset: 3px;
+}
