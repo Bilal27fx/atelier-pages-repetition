@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  background: #edf2eb;
+  color: #17352b;
+  font: 1.1rem/1.6 system-ui, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  margin: 12vh auto 0;
+  padding: 2rem;
+}
+
+h1 {
+  font: 500 clamp(2.5rem, 7vw, 4.5rem)/1 Georgia, serif;
+}
+
+output {
+  display: block;
+  margin: 1rem 0;
+}
